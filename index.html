@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="demo"></h1>
+
+    <script>
+        
+
+        function mydisplay(result){
+            document.getElementById("demo").innerHTML=result
+        }
+
+        function calculate(num1,num2,mycallback ){
+            let sum = num1 + num2
+            mycallback(sum)
+        }
+
+        calculate(3,4,mydisplay)
+    </script>
+    
+</body>
+</html>
